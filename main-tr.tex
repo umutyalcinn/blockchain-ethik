@@ -1,0 +1,104 @@
+\documentclass{article}
+
+\usepackage[english]{babel}
+\usepackage[letterpaper,top=2cm,bottom=2cm,left=3cm,right=3cm,marginparwidth=1.75cm]{geometry}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+
+\title{Blockchain Teknolojisi ve Etik Uygulama Alanları}
+\author{Umut Yalçın}
+
+\begin{document}
+
+\begin{figure}
+	\includegraphics[height=1.6cm]{images/inf_logo.pdf}
+	\hfill 
+	\includegraphics[height=2.cm]{images/tau_logo.pdf}
+\end{figure}
+
+\vspace{-2cm}
+\maketitle
+
+\begin{abstract}
+Blockchain teknolojisi son yıllarda oldukça dikkat çeken hızla gelişen yenilikçi bir teknolojidir. Merkeziyetsiz oluşu, şeffaflığı ve değiştirilemez veri kayıtları sayesinde finans, lojistik gibi pek çok alanda kullanılmaya başlanmıştır. Diğer yeni teknolojide olduğu gibi blockchain teknolojisi de etik açısından çeşitli problemler ortaya çıkarmıştır. Bu çalışma blockchain teknolojisini etik bakış açısından incelemekte ve bu alanda yapılmış diğer çalışmaları ortaya koymaktadır.
+\end{abstract}
+
+\section{Giriş}
+
+\subsection{Blockchain Teknolojisinin Ortaya Çıkışı ve Hayatımıza Girişi}
+
+Blockchain teknolojisinin teorik altyapısı 1991 yılında Stuart Haber ve W. Scott Stornetta tarafından yapılan dijital belgelerin zaman bilgisi ile damgalanması üzerine yaptıkları çalışma \cite{haber1991timestamp} ile ortaya konuldu. Bu çalışmada verilerin değiştirilemez şekilde zincirlenmesi, kriptografik hash kullanımı gibi bugün blockchain’in temelini oluşturan fikirler yer aldı. 2000'li yıllarda yapılan çalışmalarda blockchain teknolojisinin merkeziyetsiz dijital değer transfer sistemlerinde kullanılması önerilmiştir. 2008 yılında Satoshi Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System \cite{nakamoto2008bitcoin} adlı makalesiyle kendinden önceki teorik çalışmaları toplayarak pratik bir çözüm sunmuştur. Bitcoin ile birlikte modern anlamda blockchain teknolojisi hayatımıza katılmış oldu.
+
+\subsection{Blockchain Teknolojisinin Temelleri}
+
+Blockchain teknolojisinin temeli, birbirlerine kriptografik olarak güçlü bir şekilde bağlı veri bloklarına dayanmaktadır. Bu şekilde bir zincir meydana gelir. Zincirdeki her eleman, zincirin o anki durumunun kriptgrafik bir özetini (hash) taşır. Bu değerin hesaplanması işlem gücü açısından zor, fakat doğrulanması oldukça kolaydır. Bu iş yükü, zincirin bir halkası değiştirildiğinde zincirin devamındaki tüm elemenaların tekrardan hesaplanmasını imkansız hale getirmektedir. Bu mekanizmaya "Proof of Work" denmektedir.
+
+Blok zincirlerinin oluşturulması ve dağıtılması için düğümlerin birbirlerine doğrudan bağlı olduğu (peer-to-peer) bir ağ oluşturulur. Ağdaki her eleman zincirin bir kopyasını saklar ve zincire yeni halka oluşturmak için gereken şifreleme problemini çözmeye çalışır. Problemi çözdüğünde diğer elemanlar yeni veriyi doğrular ve bu şekilde zincire yeni bir veri eklenmiş olur. Farklı sebeplerden dolayı ağda birirleri ile çelişen zincirler oluşabilir. Bu noktada en uzun ve işlem gücü olarak en çok çaba gösterilmiş zincir doğru kabul edilir. Bu sayede kötü niyetli bir kişinin zinciri manipüle edebilmesi için, ağdaki işlem gücünün en az \%51'ine sahip olması gerekir ki bu durum pek mümkün değildir.
+
+
+\section{Kavramsal Çerçeve}
+
+Blockchain teknolojisinin etik açıdan değerlendirilmesinde birkaç temel kavram öne çıkmaktadır.
+
+Öncelikle \textbf{mahremiyet}, bireylerin kişisel verileri üzerinde söz sahibi olma hakkını ifade eder. Blockchain'de verilerin kalıcı ve değiştirilemez biçimde saklanması, kişilerin bu veriler üzerindeki kontrolünü sınırlayabileceği için gizlilik açısından çeşitli tartışmalara yol açmaktadır.
+
+Bir diğer önemli kavram olan \textbf{sorumluluk}, gerçekleştirilen bir işlemin ya da eylemin kime ait olduğunun belirlenmesiyle ilgilidir. Ancak blockchain’in merkeziyetsiz yapısı, sorumluluğun açık bir şekilde tespit edilmesini zorlaştırarak bu konuyu etik açıdan daha karmaşık bir hale getirmektedir.
+1
+\textbf{Adalet} ise kaynakların ve fırsatların eşit bir biçimde dağılıp dağılmadığını sorgular. Blockchain, finansal katılımı artırma potansiyeline sahip olmakla birlikte, teknolojiye erişimi olmayan bireyler için yeni eşitsizliklerin oluşmasına da zemin hazırlayabilir. Ayrıca ekonomik olarak güçlü olanlar daha yüksek işlem gücüne sahip donanımlar ortaya koyarak daha fazla kazanç sağlayabilirler.
+
+\textbf{Güvenlik}, blockchain’in en güçlü yanlarından biri olarak kabul edilir. Kriptografik yöntemler sayesinde veriler büyük ölçüde korunur; ancak yazılım açıkları veya siber saldırılar gibi risklerin tamamen ortadan kalktığını söylemek mümkün değildir.
+
+Son olarak, \textbf{özerklik}, bireylerin kendi kararlarını bağımsız bir şekilde alabilme yetisini ifade eder. Blockchain’in merkeziyetsiz yapısı, kullanıcıların süreçler üzerinde daha fazla kontrol sahibi olmasını sağlayarak bu ilkeyi desteklemektedir..
+
+\section{Etik Teoriler}
+
+\subsection{Faydacılık (Utilitarizm)}
+
+Faydacılık (utilitarizm), bir eylemin ahlaki değerini, o eylemin toplamda ne kadar yarar ürettiğine bakarak belirleyen bir yaklaşımdır.Bu bakış açısına göre en doğru eylem, en fazla iyi sonucu ortaya çıkaran eylemdir. Blockchain teknolojisi de bu çerçevede değerlendirildiğinde, güvenilir ve değiştirilemez veri üretebilme ve saklama kabiliyeti ile farklı alanlarda değer yaratmak için kullanılabilir. Sağladığı güvene dayalı merkeziyetsiz ağ ile hata yapma ve elinde bulundurduğu yetki ve sorumluluğu kamu yararı dışında kendi yararına kullanabilecek bir otoriteyi ortadan kaldırmaktadır.
+
+Toplumun çoğunluğunun faydası her zaman toplumum her ferdinin bireysel faydası anlamına gelmeyebilir. Bu noktada toplumsal fayda, bireyin hakları ile sınırlandırılmalıdır. Sadece belirli toplumsal sınıf veya gruba odaklanılmamalı, bazı kesimler göz ardı edilmemelidir. 
+
+\subsection{Deontoloji}
+
+Deontolojik etik yaklaşımı, bir eylemin ahlaki değerini sonuçlarından ziyade belirli ilkelere, kurallara ve yükümlülüklere uygunluğu üzerinden değerlendirir. Bu çerçevede bireylerin veri gizliliğine sahip olması, sonuç ne olursa olsun korunması gereken temel bir hak olarak görülür.
+
+Blockchain teknolojisinin değiştirilemez ve kalıcı veri yapısı ise özellikle “unutulma hakkı” gibi temel haklarla zaman zaman çatışabilmektedir. Bu durum, teknolojinin etik açıdan değerlendirilmesinde deontolojik bakış açısının önemini artırmaktadır.
+
+Blockchain zincirlerinde veri tutulabildiği gibi belirli koşullar altında otomatik olarak çalışan programlar da tutulabilmektedir. Bu programlara "Smart Contract" denmektedir. Bu programlar da tıpkı zincirin diğer tüm ögeleri gibi herkes tarafından okunabilir ve değiştirilemez olarak tutulmaktadır. Bu özelliği sayesinde deontolojik yaklaşıma oldukça uygundur. Zincir, dijital sözleşmeler doğrultusunda açık ve net kurallar ile yönetilebilir.
+
+\subsection{Erdem Etiği}
+
+Erdem etiği, ahlaki değerlendirmelerde eylemlerden çok bireylerin karakter özelliklerine odaklanır. Bu perspektiften bakıldığında, blockchain teknolojisini tasarlayan ve geliştiren kişilerin dürüstlük, sorumluluk ve şeffaflık gibi erdemlere sahip olması büyük önem taşır. Blockchain de özü gereği şeffaflık, güven, ve netlik ilkelerini sistemin içerisinde barındırır.
+
+\subsection{Hak Temelli Yaklaşımlar}
+
+Hak temelli etik anlayışı, bireylerin sahip olduğu temel hakların korunmasını ve gözetilmesini merkeze alır. Bu bakış açısına göre blockchain teknolojisi, özellikle fikri mülkiyet haklarının güvenli bir şekilde saklanması ve doğrulanması açısından önemli katkılar sunabilir.
+
+Verinin değiştirilemez ve silinemez olarak saklanması, bireyin kişisel verilerinin güvenliği ilkesini zedeleyebilir. Bu sebeple herhangi hassas ve gizli kalması gereken bir verinin bir blok zincirine yazılmamasına dikkat edilmelidir.
+
+\section{Mesleki Etik Kodlar}
+
+Bilişim alanında yaygın olarak kabul edilen iki temel etik kod, ACM ve IEEE tarafından ortaya konmuştur.
+
+ACM'nin etik ilkeleri; zarar vermekten kaçınma, dürüstlük, güvenilirlik ve mesleki sorumluluk gibi değerleri ön plana çıkarır. IEEE etik kodu ise topluma karşı sorumluluğu, güvenliği gözetmeyi ve her koşulda etik davranmayı temel birer ilke olarak vurgular.
+
+Blockchain teknolojisinin geliştirilmesi sürecinde bu etik ilkelerin dikkate alınması, hem kullanıcı güveninin sağlanması hem de teknolojinin toplumsal faydaya hizmet etmesi açısından büyük önem taşımaktadır.
+
+\section{Tartışma ve Değerlendirme}
+
+Farklı etik teoriler, blockchain teknolojisini birbirinden farklı perspektiflerle ele almaktadır. Faydacılık, teknolojinin toplum genelinde yaratabileceği toplam faydaya odaklanırken; deontoloji, sonuçlardan bağımsız olarak bireylerin sahip olduğu temel hakların korunmasını öncelikli görür.
+
+Mesleki etik kodlar ise bu teorik yaklaşımların uygulamada nasıl karşılık bulacağını belirlemeye yardımcı olur. Bu çerçevede blockchain teknolojisinin etik açıdan değerlendirilmesi, tek bir bakış açısına indirgenemeyecek kadar çok boyutlu bir yaklaşım gerektirmektedir.
+
+\section{Sonuç}
+
+Sonuç olarak, blockchain teknolojisi önemli fırsatlar sunmasına rağmen, beraberinde çeşitli etik tartışmaları da getirmektedir. Bu teknolojinin toplumsal açıdan olumlu bir katkı sağlayabilmesi için etik ilkelerin geliştirme ve uygulama süreçlerinde dikkate alınması büyük önem taşır.
+
+Gelecekte blockchain sistemlerinin daha güvenli, daha şeffaf ve kullanıcıların ihtiyaçlarına daha fazla odaklanan bir yapıya kavuşması beklenmektedir. Bu dönüşüm sürecinde etik değerlendirmeler, teknolojinin yönünü belirleyen temel unsurlardan biri olmaya devam edecektir.
+
+\bibliographystyle{alpha}
+\bibliography{sample}
+
+\end{document}

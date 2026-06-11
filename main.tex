@@ -1,0 +1,180 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage{mathptmx}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{csquotes}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{sectsty}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{sample.bib}
+
+\onehalfspacing
+\sectionfont{\fontsize{14}{16}\selectfont}
+\subsectionfont{\fontsize{14}{16}\selectfont}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\begin{figure}[ht]
+    \includegraphics[height=1.6cm]{images/inf_logo.pdf}
+    \hfill
+    \includegraphics[height=2cm]{images/tau_logo.pdf}
+\end{figure}
+
+\vspace{1.2cm}
+\begin{center}
+{\Large \textbf{INF210 Seminar Informatik und Ethik}}\\[0.6cm]
+{\large Theoretischer Zwischenprüfungsbericht}\\[1.2cm]
+{\LARGE \textbf{Die ethische Dimension der Blockchain-Technologie:}}\\[0.2cm]
+{\LARGE \textbf{Theoretische Ansätze, berufsethische Kodizes und Regulierung}}\\[1.4cm]
+\end{center}
+
+\noindent\textbf{Kursname:} INF210 Seminar Informatik und Ethik\\
+\textbf{Gruppennummer:} 15\\
+\textbf{Name und Nachname:} Umut Yalçın\\
+\textbf{Matrikelnummer:} 200503021\\
+\textbf{Abgabedatum:} 08.04.2026
+
+\vfill
+\begin{center}
+Türkisch-Deutsche Universität\\
+Fachbereich Computer Engineering
+\end{center}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
+
+\begin{abstract}
+Die Blockchain-Technologie verbreitet sich aufgrund ihrer dezentralen Registerstruktur, ihrer verifizierbaren Transaktionslogik und ihres Potenzials zur Verringerung der Abhängigkeit von Intermediären schnell in Bereichen wie Finanzen, Lieferkette und digitaler Identität. Diese technischen Vorteile erzeugen jedoch zugleich starke ethische Spannungen. Die Beziehung zwischen unveränderlicher Datenstruktur und dem Recht auf Vergessenwerden, das Gleichgewicht zwischen Transparenz und Privatsphäre, die Verteilung von Verantwortung in verteilten Systemen, Zugangsungleichheiten und die Auswirkungen von Sicherheitslücken auf Nutzer zählen zu den wichtigsten dieser Spannungen. Diese Arbeit zielt darauf ab, die Blockchain-Technologie nicht nur über technische Leistungsfähigkeit, sondern zusammen mit normativen Prinzipien wie Privatsphäre, Gerechtigkeit, Autonomie, Sicherheit, geistigem Eigentum und Rechenschaftspflicht zu bewerten.
+
+Der Bericht basiert auf einem theoretischen Rahmen; eine Fallanalyse zu einem bestimmten Ereignis oder einer bestimmten Institution wurde nicht durchgeführt. Zunächst wird der begriffliche Rahmen aufgebaut, anschließend werden Utilitarismus, Deontologie, Tugendethik und rechtebasierte Ansätze auf den Blockchain-Bereich angewandt. In den folgenden Abschnitten wird die praktische Leitfunktion der berufsethischen Kodizes von ACM und IEEE untersucht, und Regulierungsentwicklungen in der Türkei, in Deutschland und auf internationaler Ebene werden mit ethischen Debatten in Beziehung gesetzt. Die Ergebnisse zeigen, dass in der Blockchain-Governance keine einzelne ethische Theorie ausreicht; ein mehrschichtiger Ansatz, der Rechtsschutz, gesellschaftlichen Nutzen, berufliche Verantwortung und das Prinzip verhältnismäßiger Regulierung gemeinsam berücksichtigt, ist nachhaltiger.
+\end{abstract}
+
+\section{Begrifflicher Rahmen}
+
+Der erste Schritt in Debatten zur Blockchain-Ethik ist die klare Definition zentraler Begriffe. Im Rahmen dieser Arbeit sind sieben Begriffe besonders bestimmend.
+
+\subsection{Privatsphäre (Privacy)}
+
+Privatsphäre ist das Recht des Individuums, Kontrolle über seine personenbezogenen Daten zu haben und zu bestimmen, zu welchen Zwecken diese Daten von wem verarbeitet werden. Da Transaktionen in Blockchain-Systemen meist in ein offenes Register geschrieben werden, können selbst Einträge, die keine direkten personenbezogenen Daten enthalten, durch Verknüpfung mit unterschiedlichen Datensätzen identifizierbar werden \parencite{finck2018blockchain}. Deshalb besteht ein Unterschied zwischen technischer Anonymität und tatsächlicher Privatsphäre. Das ethische Problem ist, wie die Spannung zwischen dem Transparenzideal und dem Recht auf Datenschutz zu steuern ist.
+
+\subsection{Verantwortung und Rechenschaftspflicht}
+
+Verantwortung ist die Frage, wer eine Begründung liefern und gegebenenfalls Sanktionen tragen muss, wenn ein Handlungsergebnis eintritt. Während in traditionellen zentralen Systemen Verantwortung innerhalb einer institutionellen Hierarchie klarer verteilt wird, entsteht in verteilten Architekturen eine mehrschichtige Struktur zwischen Entwickler, Validator, Node-Betreiber, Wallet-Anbieter und Endnutzer \parencite{zetzsche2018regulating}. Rechenschaftspflicht erfordert, dass Aufgabenbereiche und Überprüfbarkeit jeder dieser Schichten klar definiert werden.
+
+\subsection{Gerechtigkeit (Justice/Fairness)}
+
+Der Begriff Gerechtigkeit kann in den Dimensionen Technologiezugang, Nutzenverteilung und Risikoteilung betrachtet werden. Blockchain-Systeme haben zwar das Potenzial, finanzielle Inklusion zu erhöhen, können aber durch hohe Transaktionsgebühren, technische Wissensbarrieren und Hardwarekosten neue Ungleichheiten erzeugen. Insbesondere wird kritisiert, dass Akteure, die früh in das System eintreten, höhere wirtschaftliche Vorteile erzielen \parencite{de2018blockchain}. Daher sollte Gerechtigkeit nicht nur über technische Neutralität des Systems, sondern über seine gesellschaftlichen Wirkungen bewertet werden.
+
+\subsection{Sicherheit (Security)}
+
+Blockchain-Netzwerke schützen die Datenintegrität durch kryptographische Methoden stark; dies bedeutet jedoch nicht, dass Sicherheit absolut ist. Smart-Contract-Fehler, Schwachstellen in Brückenprotokollen, Probleme im Schlüsselmanagement und Social-Engineering-Angriffe erzeugen erhebliche Risiken \parencite{conti2018survey}. Ethisch ist Sicherheit nicht nur ein technisches Ziel, sondern Teil der Pflicht, Schaden von Nutzern abzuwenden.
+
+\subsection{Geistiges Eigentum}
+
+Die Zeitstempelung digitaler Inhalte durch On-Chain-Einträge kann Vorteile für den Nachweis von Rechteinhaberschaft bieten. Dass ein Inhalt auf die Kette geschrieben wurde, bedeutet jedoch nicht, dass dieser Inhalt rechtmäßig und urheberrechtlich unproblematisch ist. Das ethische Problem besteht in der Vermischung von Verifikationstechnologie mit rechtlichen Fragen der Rechteinhaberschaft. Besonders in NFT-Märkten kann die unzureichende Erklärung dieser Unterscheidung Nutzer in die Irre führen.
+
+\subsection{Autonomie (Autonomy)}
+
+Autonomie betrifft die Fähigkeit des Individuums, innerhalb technischer Systeme eigene Entscheidungen unabhängig zu treffen. Dezentrale Finanzmodelle und Self-Custody können Nutzerautonomie stärken. Der Verlust privater Schlüssel, komplexe Benutzeroberflächen und irreversibler Transaktionscharakter können jedoch in der Praxis Autonomie nur für technisch kompetente Nutzer zugänglich machen. Daher ist Autonomie nicht nur ein theoretisches Recht, sondern eine Fähigkeit, die durch Nutzbarkeit und Bildungspolitik gestützt werden muss.
+
+\subsection{Beziehung zwischen Regulierung und Ethik}
+
+Regulierung ist ein institutioneller Mechanismus, der die Anwendung ethischer Prinzipien auf gesellschaftlicher Ebene ermöglicht. Während ethische Normen diskutieren, was richtig ist, bestimmt Regulierung verbindlich, welche Verhaltensweisen akzeptabel sind. Da ein erheblicher Teil ethischer Probleme im Blockchain-Bereich grenzüberschreitenden Charakter hat, ist die Harmonisierung nationaler Regelungen mit internationalen Standards besonders wichtig \parencite{fatf2021guidance,mica2023}.
+
+\section{Ethische Theorien}
+
+\subsection{Utilitarismus}
+
+Der Utilitarismus bewertet den moralischen Wert einer Handlung anhand des Gleichgewichts von erzeugtem Gesamtnutzen und Gesamtschaden. Dieser Ansatz stellt bei der Analyse der Blockchain-Technologie die Frage: Ist die Nettoauswirkung auf gesellschaftlicher Ebene positiv? Auf der positiven Seite stehen Vorteile wie die Senkung von Intermediärkosten, die Beschleunigung grenzüberschreitender Transfers, die Erschwerung von Registermanipulation und die Schaffung von Nachvollziehbarkeit. So kann etwa die Produktverfolgung in Lieferkettensystemen im Kampf gegen Fälschungen einen öffentlichen Nutzen schaffen.
+
+Die utilitaristische Bewertung muss jedoch auch negative Folgen einbeziehen. Erhebliche Verluste kleiner Anleger durch hohe Volatilität bei Investitionen in Krypto-Assets, die Erleichterung illegaler Geldtransfers, die Umweltwirkungen energieintensiver Konsensmechanismen und Betrugsopferschaft von Nutzern aufgrund technischer Wissenslücken sind Beispiele solcher negativen Folgen \parencite{conti2018survey}. Aus utilitaristischer Sicht hängt eine ethische Entscheidung nicht nur von der Innovationskraft der Technologie ab, sondern von Design- und Politikkombinationen, die den gesellschaftlichen Nettonutzen erhöhen.
+
+Aus der Regulierungsperspektive unterstützt der utilitaristische Ansatz risikobasierte Aufsicht. Die in der Türkei eingeführten Beschränkungen im Zahlungsbereich und die MASAK-Verpflichtungen beruhen auf der Logik, Gesamtschäden zu reduzieren, indem Verbraucher und Finanzsystem geschützt werden \parencite{tcmb2021,masak2021}. Auch die durch MiCA in der EU eingeführten Regeln zu Lizenzierung und Transparenz erzeugen auf ähnliche Weise utilitaristische Begründungen über Marktstabilität und Verbraucherschutz \parencite{mica2023}. Die Stärke dieser Theorie liegt in der Orientierung an messbaren Ergebnissen in der öffentlichen Politik; ihre Schwäche liegt darin, dass Minderheitenrechte im Namen des Mehrheitsnutzens vernachlässigt werden können.
+
+\subsection{Deontologie}
+
+Die deontologische Ethik stellt die Übereinstimmung mit Prinzipien und Pflichten unabhängig vom Ergebnis in den Mittelpunkt. Nach diesem Ansatz darf das Individuum niemals nur als Mittel betrachtet werden; Rechte und Pflichten erfordern bedingungslosen Respekt \parencite{quinn2016ethics}. Im Blockchain-Kontext liegt der Fokus dieses Ansatzes auf Schutz personenbezogener Daten, Einwilligung, Ehrlichkeit, Vertragstreue und der Pflicht zur Schadensvermeidung.
+
+Eines der umstrittensten Felder der deontologischen Perspektive ist die Beziehung zwischen unveränderlicher Registerstruktur und dem ``Recht auf Vergessenwerden''. Debatten im Rahmen der DSGVO bringen die Frage auf, wie Berichtigungs- oder Löschungsanträge erfüllt werden können, wenn personenbezogene Daten on-chain vorhanden sind \parencite{finck2018blockchain}. Aus deontologischer Sicht legitimiert technische Stärke einer Technologie keine Verletzung persönlicher Rechte. Deshalb sollten in der Designphase Prinzipien wie Datenminimierung, Off-Chain-Speicherung und Autorisierung beachtet werden.
+
+Der Ansatz Deutschlands und der EU zeichnet ein relativ deontologisches Profil. Lizenz-, Transparenz- und Verbraucherinformationspflichten werden als ``einzuhaltende Regeln'' definiert. Die Lizenzierung von Krypto-Verwahrdiensten unter BaFin-Aufsicht in Deutschland zielt darauf ab, die Pflichten finanzieller Akteure zu präzisieren und Verantwortlichkeitslücken zu verringern \parencite{bafin2020}. Die Stärke der Deontologie liegt darin, Rechte und Pflichten innerhalb klarer Grenzen zu schützen; ihre Schwäche liegt darin, dass starre Regeln in einem schnellen Innovationsumfeld die Anwendungselastizität verringern können.
+
+\subsection{Tugendethik}
+
+Die Tugendethik fragt vor ``Welche Handlung ist richtig?'' zunächst ``Was für ein Mensch und was für eine Berufsgemeinschaft sollten wir sein?''. In diesem Ansatz sind Charaktereigenschaften wie Ehrlichkeit, Maßhalten, Gerechtigkeitssinn, technische Bescheidenheit, Vorsicht und öffentliche Verantwortung bestimmend \parencite{quinn2016ethics}. Im Blockchain-Ökosystem beruht das Vertrauensverhältnis zwischen Entwicklern, Unternehmern, Investoren und Regulierern weitgehend auf diesen Tugenden.
+
+Aus tugendethischer Sicht wird das Problem häufig in ``legalem, aber unethischem'' Verhalten sichtbar. Das Herunterspielen von Risiken in technischer Dokumentation, die Übertragung von Verantwortung durch Vertragsklauseln, die Nutzer nicht verstehen können, Marketing mit unvollständigen Informationen für kurzfristige Preisgewinne oder das Treffen von Entscheidungen in geschlossenen Kreisen bei Projekten mit Anspruch auf Community-Governance sind Beispiele fehlender Tugend. Diese Verhaltensweisen erzeugen zwar zunächst keine rechtlichen Sanktionen, führen aber langfristig zu Vertrauenserosion.
+
+Diese Theorie betont, dass Regulierung allein nicht ausreicht. Denn Regelkonformität bleibt auf dem Niveau der ``Mindestkonformität'', wenn sie nicht durch guten Willen und beruflichen Charakter gestützt wird. Besonders für Open-Source-Entwickler und Protokolldesigner sollten Sicherheitsprüfungen, Nutzerbildung und transparente Kommunikation als tugendethische Praxis gelten. Die Stärke der Tugendethik liegt im Aufbau einer ethischen Kultur; ihre Schwäche liegt darin, dass sie schwer in messbare Leistungskriterien zu überführen ist.
+
+\subsection{Rechtebasierte Ansätze}
+
+Rechtebasierte Ansätze stellen die unveräußerlichen Grundrechte des Individuums in den Mittelpunkt: Recht auf Privatsphäre, Eigentumsrecht, Meinungsfreiheit, Recht auf Nichtdiskriminierung und Recht auf ein faires Verfahren. Die Blockchain-Technologie kann einerseits einige Rechte stärken, indem sie die digitale Repräsentation von Eigentum und zensurresistente Publikationsmodelle ermöglicht; andererseits kann sie bei falschem Design Risiken wie Überwachung, Ausschluss und irreversible Schadensproduktion erhöhen.
+
+Diese Theorie gewinnt insbesondere im Kontext von Nutzerschutz und Zugangsgerechtigkeit an Bedeutung. Wenn etwa eine Plattform das gesamte Risiko auf den Nutzer abwälzt und sich auf den Ansatz ``Schlüssel bei dir, Verantwortung bei dir'' stützt, bietet sie zwar formale Autonomie, aber keinen materiellen Rechtsschutz. Ebenso können hohe Transaktionsgebühren den Zugang einkommensschwacher Gruppen einschränken und das Gleichheitsprinzip beeinträchtigen. Die rechtebasierte Perspektive verlangt, dass Rechte bei Design- und Regulierungsentscheidungen ``standardmäßig geschützt'' werden.
+
+Auf internationaler Ebene erhöhen FATF-Standards die Nachverfolgbarkeit im Kampf gegen Kriminalität, während exzessive Datenerhebung die Privatsphäre unter Druck setzen kann \parencite{fatf2021guidance}. Die rechtebasierte Analyse schlägt hier eine Balance vor: Zwischen der für öffentliche Sicherheit notwendigen Datenverarbeitung und unverhältnismäßiger Überwachung sollte eine klare Grenze gezogen werden. Die Stärke der Theorie liegt in einem schützenden Rahmen für das Individuum; ihre Schwäche liegt darin, dass bei Rechtskonflikten (z. B. Sicherheitsrecht und Privatsphärenrecht) Priorisierungsprobleme entstehen.
+
+\section{Berufsethische Kodizes}
+
+Während ethische Theorien einen begrifflichen Kompass für Entscheidungen bieten, übersetzen berufsethische Kodizes diesen Kompass in den beruflichen Alltag. Im Informatikbereich sind die beiden einflussreichsten Kodizes der ACM Code of Ethics and Professional Conduct und der IEEE Code of Ethics \parencite{acm2018,ieee2020}.
+
+Im ACM-Kodex stehen Prinzipien wie ``Beitrag zum gesellschaftlichen Wohl'', ``Schadensvermeidung'', ``ehrlich und vertrauenswürdig sein'', ``Privatsphäre respektieren'' und ``Vertraulichkeit schützen'' im Vordergrund. Auf Blockchain-Projekte angewandt erzeugen diese Prinzipien konkrete Pflichten: keine Markteinführung ungeprüfter Smart Contracts, klare Kommunikation technischer und finanzieller Risiken an Nutzer, Anwendung von Datenminimierungsstrategien zur Verringerung von Re-Identifizierbarkeit und Gestaltung von Warnmechanismen bei Hochrisikoprodukten.
+
+Der IEEE-Kodex bietet einen starken Rahmen in den Feldern öffentliche Sicherheit, wahrheitsgemäße Aussagen, Umgang mit Interessenkonflikten, technische Kompetenz und berufliche Verantwortung. Im Blockchain-Kontext ist insbesondere das Prinzip ``Aussagen müssen realistisch und evidenzbasiert sein'' von kritischer Bedeutung. Dass Projekte ihre Behauptungen zu Skalierbarkeit, Sicherheit oder Dezentralisierung mit verifizierbaren Metriken stützen, ist nicht nur ethisch, sondern auch für technische Redlichkeit erforderlich.
+
+Zwischen den Kodizes von ACM und IEEE besteht eine wichtige Komplementarität: ACM fokussiert stärker auf direkte Wirkungen für Nutzer und Gesellschaft, während IEEE ingenieurwissenschaftliche Verantwortung und professionelle Integrität betont. Zusammen betrachtet lassen sich für Blockchain-Entwickler Mindestanforderungen als ethische Kontrollliste ableiten: Wirkungsanalyse vor dem Design, Code-Audits, verantwortungsvolle Offenlegung von Sicherheitslücken, verständliche Nutzerinformation, frühzeitige Schadenserkennung und Feedback-Mechanismen.
+
+Der wichtigste Beitrag dieser Kodizes besteht darin, den Unterschied zwischen ``technisch möglich'' und ``ethisch akzeptabel'' sichtbar zu machen. Dass eine Funktion entwickelbar ist, bedeutet nicht, dass sie unbedingt entwickelt werden sollte. Genau an diesem Punkt erinnern berufsethische Kodizes an die öffentliche Verantwortung von Informatikingenieuren.
+
+\section{Diskussion und Bewertung}
+
+\subsection{Vergleichende Bewertung der Theorien}
+
+Die Antworten der vier Theorien auf Blockchain-Anwendungen sind unterschiedlich, haben jedoch einen ergänzenden und keinen gegenseitig ausschließenden Charakter. Der Utilitarismus fokussiert die Summe gesellschaftlicher Outputs und bietet ein starkes Instrument für Entscheidungen auf Politikebene. Die Deontologie bestimmt rote Linien für Menschenwürde und Rechte und erinnert daran, dass manche Anwendungen auch dann unethisch sein können, wenn sie ``nützlich'' erscheinen. Die Tugendethik hebt institutionelle Kultur und professionellen Charakter hervor und geht damit über technische Compliance hinaus. Der rechtebasierte Ansatz wiederum stellt die Grundgarantien des Individuums in den Mittelpunkt und schützt Nutzer besonders gegenüber Plattformmacht.
+
+Das praktische Ergebnis dieser Unterschiede ist: Blockchain-Politiken, die auf nur einer Theorie beruhen, tragen das Risiko, entweder übermäßig rigide oder übermäßig flexibel zu bleiben. Ein rein utilitaristisches Regulierungsmodell könnte zum Beispiel im Namen des Mehrheitsnutzens die Privatsphäre von Minderheiten schwächen. Ein nur deontologisches Modell könnte dagegen Innovationstempo verringern und informelle Bereiche vergrößern. Deshalb ist aus ethischer Sicht der funktionalste Ansatz ein mehrschichtiges Governance-Modell, das aus einer Theorienkombination entsteht.
+
+\subsection{Regulierungsarbeiten in der Türkei, in Deutschland und weltweit}
+
+In der Türkei ist der Regulierungsansatz überwiegend auf Finanzstabilität, Verbraucherschutz und die Verhinderung der Geldwäsche von Straftaterträgen ausgerichtet. Die Regelung der Zentralbank der Republik Türkei zur Verwendung von Krypto-Assets in Zahlungen hat einen vorsichtigen Rahmen gegenüber der Positionierung von Krypto-Assets als Zahlungsmittel gezeichnet \parencite{tcmb2021}. Leitfäden der MASAK haben aus Sicht der Dienstanbieter Pflichten zur Identitätsfeststellung, zur Meldung verdächtiger Transaktionen und zur risikobasierten Überwachung gestärkt \parencite{masak2021}. Ethisch ist dieser Ansatz zwar auf utilitaristischer Grundlage mit dem Ziel der Schadensreduktion aufgebaut, steht jedoch in der Kritik, weil er den Bereich individueller Autonomie verengen kann.
+
+In Deutschland zeigt sich dagegen eine deutlichere Linie von Lizenzierung und institutioneller Aufsicht. Dass die BaFin Krypto-Verwahrtätigkeiten in den Regulierungsbereich aufgenommen hat, macht die Verantwortlichkeitskette der Marktakteure sichtbar und zielt auf eine Erhöhung des Nutzervertrauens \parencite{bafin2020}. Der ethische Beitrag dieses Ansatzes liegt in der Steigerung der Rechenschaftspflicht. Hohe Compliance-Kosten können jedoch für kleine Initiativen Markteintrittsbarrieren schaffen; dies ist hinsichtlich Gerechtigkeit und Wettbewerbsgleichheit umstritten.
+
+Auf globaler Ebene ist die MiCA-Verordnung der Europäischen Union ein wichtiger Wendepunkt. MiCA zielt darauf ab, Bestimmungen zu Transparenz, Lizenzierung, Governance und Verbraucherschutz für Emittenten und Dienstanbieter stärker zu harmonisieren \parencite{mica2023}. Die von der FATF eingeführten Standards einschließlich der Travel Rule erhöhen die Nachverfolgbarkeit bei grenzüberschreitenden Transaktionen \parencite{fatf2021guidance}. Diese Rahmenwerke sind in Bezug auf Kriminalitätsbekämpfung und Marktintegrität stark, erfordern jedoch in Bezug auf Privatsphäre und Datenminimierung eine sorgfältige Balance.
+
+Dieser Vergleich zeigt, dass ein einheitliches Modell zwischen Ländern nicht immer geeignet ist. Der ethisch nachhaltigere Weg ist ein risikobasierter, aber rechtewahrender Ansatz ``verhältnismäßiger Regulierung''. Strenge Aufsicht in Hochrisikobereichen und kontrollierte Flexibilität in innovationsnahen Niedrigrisikobereichen können sowohl Innovation als auch öffentliches Vertrauen gemeinsam schützen.
+
+\subsection{Akademische Debatten und Verantwortung des Informatikingenieurs}
+
+In der akademischen Literatur konzentrieren sich Debatten zur Blockchain-Ethik auf drei Achsen: erstens die Kritik am technologischen Determinismus (die Behauptung, Technologie sei von selbst ``gut''), zweitens die Spannung zwischen Governance und Dezentralisierung und drittens die Grenzen der Beziehung zwischen Recht und Ethik \parencite{de2018blockchain,zetzsche2018regulating}. Diese Debatten zeigen, dass Ingenieure nicht nur technische Akteure sind, die Code schreiben, sondern zugleich Verantwortung für Designentscheidungen tragen, die soziale Ergebnisse erzeugen.
+
+In der Praxis der Informatikingenieurwissenschaft sollte ethische Verantwortung in jede Phase des Projektlebenszyklus eingebettet werden. Bei der Problemdefinition sollten Fragen wie ``Wer profitiert, wer trägt Risiko?'' gestellt werden; in der Designphase sollten Privatsphäre und Sicherheit standardmäßig integriert werden; im Entwicklungsprozess sollten unabhängige Sicherheitsprüfungen erfolgen; nach der Auslieferung sollten Nutzerbeschwerden, frühzeitige Schadenserkennung und korrigierende Mechanismen betrieben werden. Ethik ist keine nachträglich hinzugefügte Compliance-Kontrolle, sondern eines der grundlegenden Qualitätskriterien ingenieurwissenschaftlicher Arbeit.
+
+An diesem Punkt ist auch die Bildungsdimension eine kritische Variable. In universitären Curricula wird Blockchain meist als technischer Inhalt unter Kryptographie, verteilten Systemen oder Finanztechnologien behandelt. Die Fähigkeit zur ethischen Entscheidungsfindung ist jedoch ebenso wie technische Kompetenz für institutionelles Vertrauen erforderlich. Studierende und junge Entwickler müssen nicht nur lernen, Protokolle zu schreiben, sondern auch Stakeholder-Analysen durchzuführen, Risikokommunikation aufzubauen und mögliche Schadensszenarien im Voraus zu bedenken. Die frühe Integration berufsethischer Kodizes in den Bildungsprozess trägt dazu bei, spätere Ethikverstöße zu verringern.
+
+\subsection{Methodische Grenzen und Zukunftsperspektive}
+
+Dieser Bericht weist trotz seines theoretischen Rahmens einige methodische Grenzen auf. Erstens führt die Arbeit keine empirische Wirkungsanalyse anhand eines bestimmten Falls durch; daher wurden die vorgeschlagenen ethischen Bewertungen nicht mit Felddaten getestet. Zweitens kann sich der hier genannte Regulierungsrahmen im Zeitverlauf aktualisieren, da sich das Regulierungsfeld schnell verändert. Drittens wurden trotz bedeutsamer Unterschiede zwischen technischen Typen der Blockchain-Technologie (öffentliche/permissionierte Netzwerke, unterschiedliche Konsensverfahren, Layer-2-Lösungen) keine detaillierten technischen Differenzierungen vorgenommen, weil sich die Arbeit auf gemeinsame ethische Probleme konzentriert.
+
+Für künftige Arbeiten sind drei Richtungen besonders wichtig. Erstens kann die Lücke zwischen Ethiktheorie und praktischen Entscheidungsprozessen durch vergleichende Fallstudien über in der Türkei und in Deutschland tätige Unternehmen messbar gemacht werden. Zweitens kann die Beziehung zwischen ``Autonomie'' und ``Verständlichkeit'' mittels Nutzererfahrungsforschung quantitativ getestet werden. Drittens sollten neue Governance-Probleme aus der Verbindung von künstlicher Intelligenz und Blockchain (automatische Entscheidungsmechanismen, On-Chain-Identitätsscoring, algorithmische Ausgrenzung) als eigenes Forschungsfeld ethisch und rechtlich behandelt werden. Eine solche Forschungsagenda würde zur Entwicklung des Feldes beitragen, die nicht nur technologiezentriert, sondern menschenzentriert ist.
+
+\section{Fazit}
+
+Diese Arbeit hat gezeigt, dass die ethische Bewertung der Blockchain-Technologie nicht auf ein einziges Prinzip oder eine einzige Theorie reduziert werden kann. Der Utilitarismus macht das Gleichgewicht von gesellschaftlichem Nutzen und Schaden sichtbar; die Deontologie zieht Grenzen für Grundrechte und Grundpflichten; die Tugendethik hebt professionellen Charakter und institutionelle Kultur hervor; rechtebasierte Ansätze stellen den Schutz des Individuums in den Mittelpunkt. Daher erfordert eine ethisch starke Blockchain-Governance die komplementäre Nutzung dieser Theorien.
+
+Regulierungsbeispiele aus der Türkei, aus Deutschland und aus dem internationalen Bereich zeigen, dass ethische Prinzipien nur durch institutionelle Regelungen gesellschaftliche Wirkung erzeugen können. Betrachtet man den risikomindernden Ansatz der Türkei, das deutsche Lizenz- und Aufsichtsmodell, die von der EU mit MiCA eingeführten Harmonisierungsbemühungen und die FATF-Standards gemeinsam, wird deutlich, dass das gemeinsame Ziel Sicherheit, Transparenz und Rechenschaftspflicht ist. Dennoch dauert die Suche nach einem Gleichgewicht in den Feldern Privatsphäre, Zugangsgerechtigkeit und Innovationskapazität an.
+
+Für die Zukunft besteht der kritischste Bedarf darin, das Verständnis von ``ethics by design'' im Blockchain-Ökosystem zum Standard zu machen. Dieser Ansatz verbindet technische Architektur, Nutzererfahrung, Rechtskonformität und berufsethische Kodizes in einem einzigen Lebenszyklus. So wird Technologie nicht nur funktional, sondern zugleich gesellschaftlich legitim und nachhaltig. Aus Sicht der Informatikingenieurwissenschaft ist die zentrale Schlussfolgerung klar: Eine verlässliche digitale Zukunft erfordert ebenso starke ethische Urteilsfähigkeit wie starke Algorithmen.
+
+\printbibliography
+
+\end{document}
